@@ -1,0 +1,7 @@
+{
+  "name": "Improsite Website Manager",
+  "description": "Helps Claude manage Improsite websites through natural conversation. Guides Claude to retrieve context before making changes, confirm destructive actions, and summarise what was updated after every action.",
+  "version": "1.0.0",
+  "author": "Improsite",
+  "url": "https://improsite.com/en/claude-mcp"
+}
